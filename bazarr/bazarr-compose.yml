@@ -1,6 +1,6 @@
 services:
   bazarr:
-    image: lscr.io/linuxserver/bazarr:1.6.3-development@sha256:3cc6a1a1ba05af34ce7cce59bbc501988980595d6291ccf99c4b04d93afaffd2
+    image: lscr.io/linuxserver/bazarr:1.6.4-development@sha256:a3c7f35d11939caff181a16f857bfbaaa81c13fa9c35b0f9de2b3f3daa5016d3
     container_name: bazarr
     network_mode: service:tailscale
     depends_on:
